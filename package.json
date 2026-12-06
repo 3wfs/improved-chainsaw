@@ -1,0 +1,29 @@
+{
+  "name": "glim",
+  "productName": "Glim",
+  "version": "1.0.0",
+  "description": "Glim, a glowy friend on a pretend desktop",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.example.glim",
+    "productName": "Glim",
+    "files": [
+      "main.js",
+      "index.html"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "Glim.exe"
+    }
+  }
+}
